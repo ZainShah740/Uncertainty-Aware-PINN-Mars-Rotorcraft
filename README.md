@@ -1,8 +1,7 @@
 # Uncertainty-Aware Physics-Informed Machine Learning for Predicting Martian Rotorcraft Aerodynamic Performance Under Variable Atmospheric Conditions
 
-![Python](https://shields.io)
-![PyTorch](https://shields.io)
-![Status](https://shields.io)
+**Domain:** Aerospace & Scientific Machine Learning · **Framework:** PyTorch (PINN & Deep Ensemble) · **Status:** Active Research (Phase I Baseline)
+
 
 ## Overview & Research Motivation
 Autonomous rotorcraft operating in the Martian atmosphere (such as NASA's *Ingenuity* and next-generation Mars Sample Recovery Helicopters) encounter severe diurnal and seasonal atmospheric density fluctuations ($\rho \approx 0.015\text{--}0.025\ \mathrm{kg/m^3}$) alongside ultra-low chord Reynolds numbers ($Re_c \approx 10^3\text{--}10^5$).
